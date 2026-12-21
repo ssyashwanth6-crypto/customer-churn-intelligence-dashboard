@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+scikit-learn==1.7.2
+openpyxl
+
+
+#streamlit run app.py
